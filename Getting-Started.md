@@ -2,7 +2,7 @@
 
 These instructions are to help you get set up locally. We will need to change the instructions as we migrate away from using Compass(a css framework/compiler that uses Ruby) to using a compiler that will work with Node.js. Without running compass, the API will still work, however the homepage will just show our markup/markdown without any styling. So, unless you're working on a ticket that involves the front-end and styling, we can get away with ignoring compass for now. The server will just show a homepage without styling. 
 
-You must have Node.js and npm installed on your machine. To get get the API server started(with an un-styled homepage), here are the instructions:
+You must have Node.js installed on your machine and be able to use ```npm```. To get get the API server started(with an un-styled homepage), here are the instructions:
 1. Fork/Clone the repository.
 2. Run ```cd numbers_api``` to get into the home directory of the repository. 
 3. Run ```npm install``` to install the Node dependencies. 
