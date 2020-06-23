@@ -4,7 +4,7 @@ These instructions are to help you get set up locally. We will need to change th
 
 #### dependencies and installation
 
-You must have Node.js installed on your machine and be able to use ```npm```. To install the Node dependencies; here are the instructions:
+You must have Node.js installed on your machine and be able to use ```npm```. To install the Node dependencies, here are the instructions:
 1. Fork/Clone the repository.
 2. Run ```cd numbers_api``` to get into the home directory of the repository. 
 3. Run ```npm install``` to install the Node dependencies. 
