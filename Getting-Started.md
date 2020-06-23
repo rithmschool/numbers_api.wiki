@@ -4,12 +4,14 @@ These instructions are to help you get set up locally. We will need to change th
 
 #### dependencies and installation
 
-You must have Node.js installed on your machine and be able to use ```npm```. To get get the API server started(with an un-styled homepage), here are the instructions:
+You must have Node.js installed on your machine and be able to use ```npm```. To install the Node dependencies; here are the instructions:
 1. Fork/Clone the repository.
 2. Run ```cd numbers_api``` to get into the home directory of the repository. 
 3. Run ```npm install``` to install the Node dependencies. 
 4. Run ```touch secrets.js``` and let this file be blank for now. This is needed because in /app.js on line 16, secrets is being imported but no file exists. This is to prevent errors when starting the server. Alternatively, you can comment out line 16. 
 
 #### starting/stopping the server
+
+To get get the API server started(with an un-styled homepage), here are the instructions:
 1. Run ```npm start``` to run the start script. This will start the Node/Express server in the background. In other words, your terminal window will close, but the server will still run in the background. 
 2. To stop the server, run ```npm stop```. This runs the stop script to stop the server running in the background. 
