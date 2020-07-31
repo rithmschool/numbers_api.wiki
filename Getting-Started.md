@@ -12,6 +12,8 @@ You must have Node.js installed on your machine and be able to use ```npm```. To
 
 #### starting/stopping the server
 
+If you have nodemon installed(highly preferred), run `nodemon`. Otherwise, follow the instructions below. 
+
 To get get the API server started(with an un-styled homepage), here are the instructions:
 1. Run ```npm start``` to run the start script. This will start the Node/Express server in the background. In other words, your terminal window will close, but the server will still run in the background. 
 2. Visit <a target="_blank" href="http://localhost:8124/">http://localhost:8124/</a> . The site may run with warnings in the terminal in the background, and these may be ignored for now. 
