@@ -10,6 +10,11 @@ You must have Node.js installed on your machine and be able to use ```npm```. To
 3. Run ```npm install``` to install the Node dependencies. 
 4. Run ```touch secrets.js``` and let this file be blank for now. This is needed because in /app.js on line 16, secrets is being imported but no file exists. This is to prevent errors when starting the server. Alternatively, you can comment out line 16. 
 
+### Compiling the CSS
+
+1. In the home directory of the repo, run ```compass compile public/``` to generate the CSS for the front end. 
+2. Do not commit the .scssc files to git. 
+
 #### starting/stopping the server
 
 If you have nodemon installed(highly preferred), run `nodemon`. Otherwise, follow the instructions below. 
