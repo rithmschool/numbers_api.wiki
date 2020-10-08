@@ -15,7 +15,7 @@ You must have Node.js installed on your machine and be able to use ```npm```. To
 1. In the home directory of the repo, run ```npm run scss``` to generate the CSS for the front end. 
 2. Do not commit the .scssc files to git. 
 
-#### starting/stopping the server
+### starting/stopping the server
 
 If you have nodemon installed(highly preferred), run `nodemon`. Otherwise, follow the instructions below. 
 
